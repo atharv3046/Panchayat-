@@ -20,7 +20,7 @@ const ThemeModeContext = createContext<ThemeContextValue | null>(null);
 
 export function ThemeModeProvider({ children }: { children: ReactNode }) {
   const systemScheme = useSystemColorScheme();
-  const [themeMode, setThemeModeState] = useState<ThemeMode>('system');
+  const [themeMode, setThemeModeState] = useState<ThemeMode>('light');
 
   useEffect(() => {
     let active = true;

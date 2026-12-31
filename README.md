@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/readme/hero-banner.jpg" alt="Panchayat — AI-powered society, without the drama" width="100%" />
+<img src="assets/readme/hero-banner.jpg" alt="Panchayat" width="100%" />
 
 <br />
 
